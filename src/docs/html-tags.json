@@ -1,0 +1,793 @@
+{
+  "html": {
+    "title": "<html>",
+    "category": "Root & Metadata",
+    "description": "Elemen akar yang membungkus seluruh isi dokumen HTML. Semua elemen lain berada di dalam tag ini.",
+    "syntax": "<html lang=\"id\">...</html>",
+    "example": "<html lang=\"id\">\n  <head>...</head>\n  <body>...</body>\n</html>"
+  },
+  "head": {
+    "title": "<head>",
+    "category": "Root & Metadata",
+    "description": "Berisi metadata dokumen seperti judul, tautan CSS, dan meta tag. Isinya tidak ditampilkan langsung di halaman.",
+    "syntax": "<head>...</head>",
+    "example": "<head>\n  <title>Judul Halaman</title>\n</head>"
+  },
+  "title": {
+    "title": "<title>",
+    "category": "Root & Metadata",
+    "description": "Menentukan judul dokumen yang muncul di tab browser dan hasil pencarian.",
+    "syntax": "<title>teks</title>",
+    "example": "<title>Toko Online Saya</title>"
+  },
+  "base": {
+    "title": "<base>",
+    "category": "Root & Metadata",
+    "description": "Menentukan URL dasar dan target default untuk semua link relatif di dalam dokumen.",
+    "syntax": "<base href=\"...\">",
+    "example": "<base href=\"https://contoh.com/\">"
+  },
+  "link": {
+    "title": "<link>",
+    "category": "Root & Metadata",
+    "description": "Menghubungkan dokumen HTML dengan resource eksternal, paling umum untuk memuat file CSS.",
+    "syntax": "<link rel=\"stylesheet\" href=\"...\">",
+    "example": "<link rel=\"stylesheet\" href=\"style.css\">"
+  },
+  "meta": {
+    "title": "<meta>",
+    "category": "Root & Metadata",
+    "description": "Menyediakan metadata tambahan seperti encoding karakter, deskripsi halaman, atau viewport untuk perangkat mobile.",
+    "syntax": "<meta name=\"...\" content=\"...\">",
+    "example": "<meta charset=\"UTF-8\">"
+  },
+  "style": {
+    "title": "<style>",
+    "category": "Root & Metadata",
+    "description": "Menyisipkan CSS langsung di dalam dokumen HTML tanpa file eksternal.",
+    "syntax": "<style>...</style>",
+    "example": "<style>\n  body { margin: 0; }\n</style>"
+  },
+  "body": {
+    "title": "<body>",
+    "category": "Root & Metadata",
+    "description": "Membungkus seluruh konten yang ditampilkan ke pengguna di halaman, seperti teks, gambar, dan elemen interaktif.",
+    "syntax": "<body>...</body>",
+    "example": "<body>\n  <h1>Halo</h1>\n</body>"
+  },
+  "address": {
+    "title": "<address>",
+    "category": "Sectioning",
+    "description": "Menandai informasi kontak untuk penulis atau pemilik dokumen/artikel, seperti alamat email atau alamat fisik.",
+    "syntax": "<address>...</address>",
+    "example": "<address>\n  Hubungi kami: info@contoh.com\n</address>"
+  },
+  "article": {
+    "title": "<article>",
+    "category": "Sectioning",
+    "description": "Menandai konten mandiri yang bisa berdiri sendiri, seperti postingan blog, berita, atau komentar.",
+    "syntax": "<article>...</article>",
+    "example": "<article>\n  <h2>Judul Artikel</h2>\n  <p>Isi artikel...</p>\n</article>"
+  },
+  "aside": {
+    "title": "<aside>",
+    "category": "Sectioning",
+    "description": "Menandai konten yang terkait tapi terpisah dari konten utama, seperti sidebar atau kotak info tambahan.",
+    "syntax": "<aside>...</aside>",
+    "example": "<aside>\n  <p>Info terkait...</p>\n</aside>"
+  },
+  "footer": {
+    "title": "<footer>",
+    "category": "Sectioning",
+    "description": "Menandai bagian footer dari halaman atau sebuah section/artikel, biasanya berisi copyright, kontak, atau link tambahan.",
+    "syntax": "<footer>...</footer>",
+    "example": "<footer>\n  <p>&copy; 2026 Perusahaan Saya</p>\n</footer>"
+  },
+  "header": {
+    "title": "<header>",
+    "category": "Sectioning",
+    "description": "Menandai bagian header dari halaman atau sebuah section, biasanya berisi judul, logo, atau navigasi.",
+    "syntax": "<header>...</header>",
+    "example": "<header>\n  <h1>Nama Situs</h1>\n</header>"
+  },
+  "h1": {
+    "title": "<h1>",
+    "category": "Sectioning",
+    "description": "Heading level 1, judul paling penting di halaman. Sebaiknya hanya satu per halaman untuk SEO yang baik.",
+    "syntax": "<h1>Judul</h1>",
+    "example": "<h1>Selamat Datang</h1>"
+  },
+  "h2": {
+    "title": "<h2>",
+    "category": "Sectioning",
+    "description": "Heading level 2, subjudul di bawah h1, biasanya untuk judul section.",
+    "syntax": "<h2>Subjudul</h2>",
+    "example": "<h2>Tentang Kami</h2>"
+  },
+  "h3": {
+    "title": "<h3>",
+    "category": "Sectioning",
+    "description": "Heading level 3, untuk sub-subjudul di bawah h2.",
+    "syntax": "<h3>...</h3>",
+    "example": "<h3>Visi Kami</h3>"
+  },
+  "h4": {
+    "title": "<h4>",
+    "category": "Sectioning",
+    "description": "Heading level 4, untuk judul dengan tingkat kepentingan lebih rendah dari h3.",
+    "syntax": "<h4>...</h4>",
+    "example": "<h4>Detail Produk</h4>"
+  },
+  "h5": {
+    "title": "<h5>",
+    "category": "Sectioning",
+    "description": "Heading level 5, jarang dipakai, untuk struktur heading yang sangat dalam.",
+    "syntax": "<h5>...</h5>",
+    "example": "<h5>Catatan Kecil</h5>"
+  },
+  "h6": {
+    "title": "<h6>",
+    "category": "Sectioning",
+    "description": "Heading level 6, level heading paling rendah dalam standar HTML.",
+    "syntax": "<h6>...</h6>",
+    "example": "<h6>Detail Teknis</h6>"
+  },
+  "hgroup": {
+    "title": "<hgroup>",
+    "category": "Sectioning",
+    "description": "Mengelompokkan satu heading utama (h1-h6) bersama elemen pendukung seperti subjudul, agar dianggap satu unit heading.",
+    "syntax": "<hgroup>...</hgroup>",
+    "example": "<hgroup>\n  <h1>Judul</h1>\n  <p>Subjudul pendukung</p>\n</hgroup>"
+  },
+  "main": {
+    "title": "<main>",
+    "category": "Sectioning",
+    "description": "Menandai konten utama/inti dari halaman. Harus unik (hanya satu per halaman) dan tidak termasuk navigasi/sidebar/footer.",
+    "syntax": "<main>...</main>",
+    "example": "<main>\n  <p>Konten utama halaman</p>\n</main>"
+  },
+  "nav": {
+    "title": "<nav>",
+    "category": "Sectioning",
+    "description": "Menandai sekumpulan link navigasi utama, seperti menu navbar atau breadcrumb.",
+    "syntax": "<nav>...</nav>",
+    "example": "<nav>\n  <a href=\"/\">Beranda</a>\n  <a href=\"/about\">Tentang</a>\n</nav>"
+  },
+  "section": {
+    "title": "<section>",
+    "category": "Sectioning",
+    "description": "Menandai bagian/seksi konten yang punya tema sendiri, biasanya diawali dengan heading.",
+    "syntax": "<section>...</section>",
+    "example": "<section>\n  <h2>Layanan Kami</h2>\n</section>"
+  },
+  "search": {
+    "title": "<search>",
+    "category": "Sectioning",
+    "description": "Menandai bagian formulir atau fungsi pencarian di halaman (elemen HTML yang relatif baru).",
+    "syntax": "<search>...</search>",
+    "example": "<search>\n  <form role=\"search\">...</form>\n</search>"
+  },
+  "blockquote": {
+    "title": "<blockquote>",
+    "category": "Konten Teks",
+    "description": "Menandai kutipan blok dari sumber lain. Bisa ditambah atribut cite berisi URL sumbernya.",
+    "syntax": "<blockquote cite=\"...\">...</blockquote>",
+    "example": "<blockquote cite=\"https://contoh.com\">\n  Ini adalah kutipan panjang.\n</blockquote>"
+  },
+  "dd": {
+    "title": "<dd>",
+    "category": "Konten Teks",
+    "description": "Menandai deskripsi/definisi dari istilah yang didefinisikan dengan <dt>, dipakai di dalam <dl>.",
+    "syntax": "<dd>...</dd>",
+    "example": "<dd>Penjelasan istilah di sini.</dd>"
+  },
+  "div": {
+    "title": "<div>",
+    "category": "Konten Teks",
+    "description": "Elemen kontainer generik tanpa makna semantik khusus, dipakai untuk mengelompokkan elemen lain (biasanya untuk styling/layout).",
+    "syntax": "<div>...</div>",
+    "example": "<div class=\"card\">...</div>"
+  },
+  "dl": {
+    "title": "<dl>",
+    "category": "Konten Teks",
+    "description": "Membungkus daftar pasangan istilah (<dt>) dan deskripsinya (<dd>), cocok untuk glosarium atau FAQ.",
+    "syntax": "<dl>...</dl>",
+    "example": "<dl>\n  <dt>HTML</dt>\n  <dd>Bahasa markup untuk halaman web.</dd>\n</dl>"
+  },
+  "dt": {
+    "title": "<dt>",
+    "category": "Konten Teks",
+    "description": "Menandai istilah yang akan dijelaskan oleh <dd> berikutnya, dipakai di dalam <dl>.",
+    "syntax": "<dt>...</dt>",
+    "example": "<dt>CSS</dt>"
+  },
+  "figcaption": {
+    "title": "<figcaption>",
+    "category": "Konten Teks",
+    "description": "Menambahkan keterangan/caption untuk konten di dalam <figure>.",
+    "syntax": "<figcaption>...</figcaption>",
+    "example": "<figcaption>Gambar 1: Diagram alur</figcaption>"
+  },
+  "figure": {
+    "title": "<figure>",
+    "category": "Konten Teks",
+    "description": "Membungkus konten mandiri seperti gambar, diagram, atau kode beserta caption-nya lewat <figcaption>.",
+    "syntax": "<figure>...</figure>",
+    "example": "<figure>\n  <img src=\"diagram.png\" alt=\"Diagram\">\n  <figcaption>Diagram sistem</figcaption>\n</figure>"
+  },
+  "hr": {
+    "title": "<hr>",
+    "category": "Konten Teks",
+    "description": "Menampilkan garis horizontal sebagai pemisah topik atau pergantian konteks.",
+    "syntax": "<hr>",
+    "example": "<p>Bagian satu</p>\n<hr>\n<p>Bagian dua</p>"
+  },
+  "li": {
+    "title": "<li>",
+    "category": "Konten Teks",
+    "description": "Menandai satu item dalam daftar, dipakai di dalam <ul>, <ol>, atau <menu>.",
+    "syntax": "<li>...</li>",
+    "example": "<li>Item pertama</li>"
+  },
+  "menu": {
+    "title": "<menu>",
+    "category": "Konten Teks",
+    "description": "Mirip <ul>, dipakai untuk daftar item berupa perintah/aksi (jarang dipakai, browser umumnya memperlakukannya sama seperti <ul>).",
+    "syntax": "<menu>...</menu>",
+    "example": "<menu>\n  <li>Salin</li>\n  <li>Tempel</li>\n</menu>"
+  },
+  "ol": {
+    "title": "<ol>",
+    "category": "Konten Teks",
+    "description": "Membungkus daftar berurutan/bernomor. Setiap itemnya ditandai dengan <li>.",
+    "syntax": "<ol>...</ol>",
+    "example": "<ol>\n  <li>Langkah pertama</li>\n  <li>Langkah kedua</li>\n</ol>"
+  },
+  "p": {
+    "title": "<p>",
+    "category": "Konten Teks",
+    "description": "Menandai satu paragraf teks.",
+    "syntax": "<p>...</p>",
+    "example": "<p>Ini adalah sebuah paragraf.</p>"
+  },
+  "pre": {
+    "title": "<pre>",
+    "category": "Konten Teks",
+    "description": "Menampilkan teks dengan format aslinya (spasi dan baris baru dipertahankan), biasanya untuk menampilkan kode.",
+    "syntax": "<pre>...</pre>",
+    "example": "<pre>\nfunction halo() {\n  console.log(\"hi\");\n}\n</pre>"
+  },
+  "ul": {
+    "title": "<ul>",
+    "category": "Konten Teks",
+    "description": "Membungkus daftar tak berurutan (bullet list). Setiap itemnya ditandai dengan <li>.",
+    "syntax": "<ul>...</ul>",
+    "example": "<ul>\n  <li>Apel</li>\n  <li>Jeruk</li>\n</ul>"
+  },
+  "a": {
+    "title": "<a>",
+    "category": "Inline",
+    "description": "Membuat hyperlink ke halaman lain, anchor di halaman yang sama, atau alamat email/telepon, lewat atribut href.",
+    "syntax": "<a href=\"...\">teks</a>",
+    "example": "<a href=\"https://contoh.com\">Kunjungi situs</a>"
+  },
+  "abbr": {
+    "title": "<abbr>",
+    "category": "Inline",
+    "description": "Menandai singkatan/akronim. Atribut title biasa dipakai untuk menjelaskan kepanjangannya saat di-hover.",
+    "syntax": "<abbr title=\"...\">...</abbr>",
+    "example": "<abbr title=\"HyperText Markup Language\">HTML</abbr>"
+  },
+  "b": {
+    "title": "<b>",
+    "category": "Inline",
+    "description": "Membuat teks tercetak tebal tanpa menambah makna penting secara semantik (gunakan <strong> jika ingin menandakan pentingnya).",
+    "syntax": "<b>...</b>",
+    "example": "<b>Perhatian</b>"
+  },
+  "bdi": {
+    "title": "<bdi>",
+    "category": "Inline",
+    "description": "Mengisolasi teks yang arah penulisannya mungkin berbeda dari sekitarnya (misal teks Arab di tengah teks Latin) agar urutan tampilnya tidak salah.",
+    "syntax": "<bdi>...</bdi>",
+    "example": "<bdi>اسم المستخدم</bdi>"
+  },
+  "bdo": {
+    "title": "<bdo>",
+    "category": "Inline",
+    "description": "Memaksa arah penulisan teks (kiri-ke-kanan atau kanan-ke-kiri) lewat atribut dir.",
+    "syntax": "<bdo dir=\"rtl\">...</bdo>",
+    "example": "<bdo dir=\"rtl\">Teks ini dibalik</bdo>"
+  },
+  "br": {
+    "title": "<br>",
+    "category": "Inline",
+    "description": "Menyisipkan baris baru (line break) di dalam teks.",
+    "syntax": "<br>",
+    "example": "<p>Baris satu<br>Baris dua</p>"
+  },
+  "cite": {
+    "title": "<cite>",
+    "category": "Inline",
+    "description": "Menandai judul karya yang dikutip atau dirujuk, seperti judul buku, film, atau lagu.",
+    "syntax": "<cite>...</cite>",
+    "example": "<cite>Laskar Pelangi</cite>"
+  },
+  "code": {
+    "title": "<code>",
+    "category": "Inline",
+    "description": "Menandai potongan kode komputer, biasanya ditampilkan dengan font monospace.",
+    "syntax": "<code>...</code>",
+    "example": "<code>const x = 1;</code>"
+  },
+  "data": {
+    "title": "<data>",
+    "category": "Inline",
+    "description": "Menghubungkan konten yang terlihat dengan nilai mesin-terbaca lewat atribut value.",
+    "syntax": "<data value=\"...\">...</data>",
+    "example": "<data value=\"2026-06-20\">20 Juni 2026</data>"
+  },
+  "dfn": {
+    "title": "<dfn>",
+    "category": "Inline",
+    "description": "Menandai istilah yang sedang didefinisikan untuk pertama kali dalam konteks tersebut.",
+    "syntax": "<dfn>...</dfn>",
+    "example": "<dfn>HTML</dfn> adalah bahasa markup."
+  },
+  "em": {
+    "title": "<em>",
+    "category": "Inline",
+    "description": "Menekankan penekanan (emphasis) pada teks, biasanya ditampilkan miring. Mengubah makna kalimat secara semantik.",
+    "syntax": "<em>...</em>",
+    "example": "<p>Ini <em>sangat</em> penting.</p>"
+  },
+  "i": {
+    "title": "<i>",
+    "category": "Inline",
+    "description": "Menandai teks dengan nada/suasana berbeda (misal istilah asing, nama kapal), ditampilkan miring tanpa makna penting khusus.",
+    "syntax": "<i>...</i>",
+    "example": "<i>et cetera</i>"
+  },
+  "kbd": {
+    "title": "<kbd>",
+    "category": "Inline",
+    "description": "Menandai input dari keyboard atau perintah yang harus diketik pengguna.",
+    "syntax": "<kbd>...</kbd>",
+    "example": "Tekan <kbd>Ctrl</kbd> + <kbd>C</kbd>"
+  },
+  "mark": {
+    "title": "<mark>",
+    "category": "Inline",
+    "description": "Menyorot/highlight teks yang relevan dalam konteks tertentu, seperti hasil pencarian.",
+    "syntax": "<mark>...</mark>",
+    "example": "Hasil pencarian: <mark>HTML</mark> adalah..."
+  },
+  "q": {
+    "title": "<q>",
+    "category": "Inline",
+    "description": "Menandai kutipan singkat inline (dalam satu baris/kalimat). Browser otomatis menambah tanda kutip.",
+    "syntax": "<q>...</q>",
+    "example": "Dia berkata, <q>Halo dunia</q>."
+  },
+  "rp": {
+    "title": "<rp>",
+    "category": "Inline",
+    "description": "Menyediakan tanda kurung fallback untuk browser yang tidak mendukung ruby annotation (<ruby>).",
+    "syntax": "<rp>(</rp>",
+    "example": "<ruby>漢<rp>(</rp><rt>kan</rt><rp>)</rp></ruby>"
+  },
+  "rt": {
+    "title": "<rt>",
+    "category": "Inline",
+    "description": "Menampilkan teks anotasi (biasanya cara baca) untuk karakter di dalam elemen <ruby>.",
+    "syntax": "<rt>...</rt>",
+    "example": "<ruby>漢<rt>kan</rt></ruby>"
+  },
+  "ruby": {
+    "title": "<ruby>",
+    "category": "Inline",
+    "description": "Menampilkan anotasi ruby, umum dipakai untuk menunjukkan cara baca karakter Asia Timur seperti Kanji.",
+    "syntax": "<ruby>...</ruby>",
+    "example": "<ruby>東京<rt>Tokyo</rt></ruby>"
+  },
+  "s": {
+    "title": "<s>",
+    "category": "Inline",
+    "description": "Menandai teks yang sudah tidak akurat/relevan lagi dengan garis coret (strikethrough).",
+    "syntax": "<s>...</s>",
+    "example": "<s>Rp100.000</s> Rp75.000"
+  },
+  "samp": {
+    "title": "<samp>",
+    "category": "Inline",
+    "description": "Menandai contoh output dari program atau sistem komputer.",
+    "syntax": "<samp>...</samp>",
+    "example": "<samp>Error: file not found</samp>"
+  },
+  "small": {
+    "title": "<small>",
+    "category": "Inline",
+    "description": "Menandai teks cetakan kecil, biasanya untuk keterangan tambahan, disclaimer, atau lisensi.",
+    "syntax": "<small>...</small>",
+    "example": "<small>Syarat dan ketentuan berlaku.</small>"
+  },
+  "span": {
+    "title": "<span>",
+    "category": "Inline",
+    "description": "Elemen inline generik tanpa makna semantik khusus, dipakai untuk styling atau pengelompokan teks dalam satu baris.",
+    "syntax": "<span>...</span>",
+    "example": "<span class=\"highlight\">teks</span>"
+  },
+  "strong": {
+    "title": "<strong>",
+    "category": "Inline",
+    "description": "Menandai teks yang penting secara semantik, biasanya ditampilkan tebal.",
+    "syntax": "<strong>...</strong>",
+    "example": "<strong>Wajib diisi</strong>"
+  },
+  "sub": {
+    "title": "<sub>",
+    "category": "Inline",
+    "description": "Menampilkan teks subscript (turun & lebih kecil), umum untuk rumus kimia atau pecahan.",
+    "syntax": "<sub>...</sub>",
+    "example": "H<sub>2</sub>O"
+  },
+  "sup": {
+    "title": "<sup>",
+    "category": "Inline",
+    "description": "Menampilkan teks superscript (naik & lebih kecil), umum untuk pangkat atau catatan kaki.",
+    "syntax": "<sup>...</sup>",
+    "example": "x<sup>2</sup>"
+  },
+  "time": {
+    "title": "<time>",
+    "category": "Inline",
+    "description": "Menandai tanggal/waktu dalam format yang bisa dibaca mesin lewat atribut datetime.",
+    "syntax": "<time datetime=\"...\">...</time>",
+    "example": "<time datetime=\"2026-06-20\">20 Juni 2026</time>"
+  },
+  "u": {
+    "title": "<u>",
+    "category": "Inline",
+    "description": "Menampilkan teks dengan garis bawah tanpa makna semantik tertentu. Gunakan hati-hati agar tidak dikira link.",
+    "syntax": "<u>...</u>",
+    "example": "<u>Catatan</u>"
+  },
+  "var": {
+    "title": "<var>",
+    "category": "Inline",
+    "description": "Menandai nama variabel dalam konteks matematika atau pemrograman.",
+    "syntax": "<var>...</var>",
+    "example": "<var>x</var> = 5"
+  },
+  "wbr": {
+    "title": "<wbr>",
+    "category": "Inline",
+    "description": "Menandai titik di mana browser boleh memecah baris (word break opportunity) jika diperlukan, tanpa menambah tanda hubung.",
+    "syntax": "<wbr>",
+    "example": "superkalifragilistik<wbr>ekspialidosius"
+  },
+  "area": {
+    "title": "<area>",
+    "category": "Media",
+    "description": "Mendefinisikan area yang bisa diklik di dalam <map> (image map), biasanya berbentuk lingkaran/poligon/persegi.",
+    "syntax": "<area shape=\"...\" coords=\"...\" href=\"...\">",
+    "example": "<area shape=\"rect\" coords=\"0,0,100,100\" href=\"link.html\">"
+  },
+  "audio": {
+    "title": "<audio>",
+    "category": "Media",
+    "description": "Menyisipkan dan memutar file audio di halaman dengan kontrol bawaan browser.",
+    "syntax": "<audio controls src=\"...\"></audio>",
+    "example": "<audio controls src=\"musik.mp3\"></audio>"
+  },
+  "img": {
+    "title": "<img>",
+    "category": "Media",
+    "description": "Menampilkan gambar di halaman. Atribut alt wajib diisi untuk aksesibilitas dan SEO.",
+    "syntax": "<img src=\"...\" alt=\"...\">",
+    "example": "<img src=\"logo.png\" alt=\"Logo perusahaan\">"
+  },
+  "map": {
+    "title": "<map>",
+    "category": "Media",
+    "description": "Mendefinisikan image map, yaitu peta area klik di atas sebuah gambar, digabung dengan elemen <area>.",
+    "syntax": "<map name=\"...\">...</map>",
+    "example": "<map name=\"peta\">\n  <area shape=\"rect\" coords=\"0,0,50,50\" href=\"x.html\">\n</map>"
+  },
+  "track": {
+    "title": "<track>",
+    "category": "Media",
+    "description": "Menambahkan trek teks (subtitle/caption) ke elemen <video> atau <audio>.",
+    "syntax": "<track src=\"...\" kind=\"subtitles\">",
+    "example": "<track src=\"sub-id.vtt\" kind=\"subtitles\" srclang=\"id\">"
+  },
+  "video": {
+    "title": "<video>",
+    "category": "Media",
+    "description": "Menyisipkan dan memutar file video di halaman dengan kontrol bawaan browser.",
+    "syntax": "<video controls src=\"...\"></video>",
+    "example": "<video controls width=\"320\" src=\"video.mp4\"></video>"
+  },
+  "embed": {
+    "title": "<embed>",
+    "category": "Embedded",
+    "description": "Menyisipkan konten eksternal atau plugin (jarang dipakai sekarang, umumnya diganti <iframe>/<object>).",
+    "syntax": "<embed src=\"...\" type=\"...\">",
+    "example": "<embed src=\"file.pdf\" type=\"application/pdf\">"
+  },
+  "iframe": {
+    "title": "<iframe>",
+    "category": "Embedded",
+    "description": "Menyisipkan halaman web lain di dalam halaman saat ini sebagai jendela terpisah (inline frame).",
+    "syntax": "<iframe src=\"...\"></iframe>",
+    "example": "<iframe src=\"https://contoh.com\" width=\"600\" height=\"400\"></iframe>"
+  },
+  "object": {
+    "title": "<object>",
+    "category": "Embedded",
+    "description": "Menyisipkan resource eksternal seperti PDF, gambar, atau konten plugin (alternatif <embed>/<iframe>).",
+    "syntax": "<object data=\"...\" type=\"...\"></object>",
+    "example": "<object data=\"file.pdf\" type=\"application/pdf\"></object>"
+  },
+  "param": {
+    "title": "<param>",
+    "category": "Embedded",
+    "description": "Menentukan parameter tambahan untuk elemen <object>.",
+    "syntax": "<param name=\"...\" value=\"...\">",
+    "example": "<param name=\"autoplay\" value=\"true\">"
+  },
+  "picture": {
+    "title": "<picture>",
+    "category": "Embedded",
+    "description": "Membungkus beberapa sumber gambar (<source>) dan satu <img> fallback, agar browser memilih gambar paling sesuai (responsive image).",
+    "syntax": "<picture>...</picture>",
+    "example": "<picture>\n  <source srcset=\"besar.jpg\" media=\"(min-width:800px)\">\n  <img src=\"kecil.jpg\" alt=\"...\">\n</picture>"
+  },
+  "source": {
+    "title": "<source>",
+    "category": "Embedded",
+    "description": "Menentukan satu sumber media alternatif untuk <picture>, <video>, atau <audio>.",
+    "syntax": "<source src=\"...\" type=\"...\">",
+    "example": "<source src=\"video.webm\" type=\"video/webm\">"
+  },
+  "canvas": {
+    "title": "<canvas>",
+    "category": "Scripting",
+    "description": "Menyediakan area kosong untuk menggambar grafis secara dinamis lewat JavaScript (2D/WebGL).",
+    "syntax": "<canvas width=\"...\" height=\"...\"></canvas>",
+    "example": "<canvas id=\"grafik\" width=\"400\" height=\"200\"></canvas>"
+  },
+  "noscript": {
+    "title": "<noscript>",
+    "category": "Scripting",
+    "description": "Menampilkan konten alternatif jika JavaScript di browser pengguna dimatikan atau tidak didukung.",
+    "syntax": "<noscript>...</noscript>",
+    "example": "<noscript>JavaScript harus diaktifkan untuk melihat halaman ini.</noscript>"
+  },
+  "script": {
+    "title": "<script>",
+    "category": "Scripting",
+    "description": "Menyisipkan atau memuat kode JavaScript ke dalam halaman.",
+    "syntax": "<script src=\"...\"></script>",
+    "example": "<script src=\"app.js\"></script>"
+  },
+  "del": {
+    "title": "<del>",
+    "category": "Edits",
+    "description": "Menandai teks yang telah dihapus/dicoret dari dokumen (strikethrough). Biasa dipakai bersama <ins> untuk menunjukkan revisi.",
+    "syntax": "<del>...</del>",
+    "example": "<del>Rp50.000</del>"
+  },
+  "ins": {
+    "title": "<ins>",
+    "category": "Edits",
+    "description": "Menandai teks yang baru disisipkan/ditambahkan ke dokumen, biasanya tampil dengan garis bawah.",
+    "syntax": "<ins>...</ins>",
+    "example": "<ins>Rp40.000</ins>"
+  },
+  "caption": {
+    "title": "<caption>",
+    "category": "Tabel",
+    "description": "Menambahkan judul/keterangan untuk sebuah tabel <table>.",
+    "syntax": "<caption>...</caption>",
+    "example": "<caption>Data Penjualan 2026</caption>"
+  },
+  "col": {
+    "title": "<col>",
+    "category": "Tabel",
+    "description": "Mendefinisikan properti (misal lebar/style) untuk satu kolom di dalam <colgroup>.",
+    "syntax": "<col span=\"...\">",
+    "example": "<col style=\"background-color: #eee;\">"
+  },
+  "colgroup": {
+    "title": "<colgroup>",
+    "category": "Tabel",
+    "description": "Mengelompokkan satu atau beberapa kolom tabel untuk diberi styling bersama lewat <col>.",
+    "syntax": "<colgroup>...</colgroup>",
+    "example": "<colgroup>\n  <col span=\"2\">\n</colgroup>"
+  },
+  "table": {
+    "title": "<table>",
+    "category": "Tabel",
+    "description": "Membungkus seluruh data tabel, terdiri dari baris (<tr>) dan sel (<td>/<th>).",
+    "syntax": "<table>...</table>",
+    "example": "<table>\n  <tr><th>Nama</th></tr>\n  <tr><td>Budi</td></tr>\n</table>"
+  },
+  "tbody": {
+    "title": "<tbody>",
+    "category": "Tabel",
+    "description": "Mengelompokkan baris-baris (<tr>) yang merupakan isi/badan utama tabel, terpisah dari header dan footer.",
+    "syntax": "<tbody>...</tbody>",
+    "example": "<tbody>\n  <tr><td>Data 1</td></tr>\n</tbody>"
+  },
+  "td": {
+    "title": "<td>",
+    "category": "Tabel",
+    "description": "Menandai satu sel data biasa di dalam baris tabel (<tr>).",
+    "syntax": "<td>...</td>",
+    "example": "<td>Data</td>"
+  },
+  "tfoot": {
+    "title": "<tfoot>",
+    "category": "Tabel",
+    "description": "Mengelompokkan baris-baris ringkasan/footer di bagian bawah tabel.",
+    "syntax": "<tfoot>...</tfoot>",
+    "example": "<tfoot>\n  <tr><td>Total</td></tr>\n</tfoot>"
+  },
+  "th": {
+    "title": "<th>",
+    "category": "Tabel",
+    "description": "Menandai satu sel header tabel, biasanya tampil tebal dan rata tengah secara default.",
+    "syntax": "<th>...</th>",
+    "example": "<th>Nama</th>"
+  },
+  "thead": {
+    "title": "<thead>",
+    "category": "Tabel",
+    "description": "Mengelompokkan baris-baris header di bagian atas tabel.",
+    "syntax": "<thead>...</thead>",
+    "example": "<thead>\n  <tr><th>Nama</th></tr>\n</thead>"
+  },
+  "tr": {
+    "title": "<tr>",
+    "category": "Tabel",
+    "description": "Menandai satu baris di dalam tabel, berisi sel <td> atau <th>.",
+    "syntax": "<tr>...</tr>",
+    "example": "<tr><td>Data</td></tr>"
+  },
+  "button": {
+    "title": "<button>",
+    "category": "Form",
+    "description": "Membuat tombol yang bisa diklik untuk submit form, reset form, atau menjalankan aksi JavaScript.",
+    "syntax": "<button type=\"...\">teks</button>",
+    "example": "<button type=\"submit\">Kirim</button>"
+  },
+  "datalist": {
+    "title": "<datalist>",
+    "category": "Form",
+    "description": "Menyediakan daftar pilihan saran (autocomplete) untuk sebuah <input>.",
+    "syntax": "<datalist id=\"...\">...</datalist>",
+    "example": "<datalist id=\"kota\">\n  <option value=\"Jakarta\">\n</datalist>"
+  },
+  "fieldset": {
+    "title": "<fieldset>",
+    "category": "Form",
+    "description": "Mengelompokkan beberapa elemen form yang terkait menjadi satu kesatuan, biasanya dengan border.",
+    "syntax": "<fieldset>...</fieldset>",
+    "example": "<fieldset>\n  <legend>Data Diri</legend>\n  <input type=\"text\">\n</fieldset>"
+  },
+  "form": {
+    "title": "<form>",
+    "category": "Form",
+    "description": "Membungkus elemen-elemen input untuk dikirim sebagai satu kesatuan data ke server.",
+    "syntax": "<form action=\"...\" method=\"...\">...</form>",
+    "example": "<form action=\"/submit\" method=\"post\">\n  <input type=\"text\" name=\"nama\">\n</form>"
+  },
+  "input": {
+    "title": "<input>",
+    "category": "Form",
+    "description": "Membuat field input untuk pengguna. Jenisnya ditentukan oleh atribut type (text, email, checkbox, dll).",
+    "syntax": "<input type=\"...\" name=\"...\">",
+    "example": "<input type=\"email\" name=\"email\" placeholder=\"email@contoh.com\">"
+  },
+  "label": {
+    "title": "<label>",
+    "category": "Form",
+    "description": "Memberi label/keterangan untuk elemen form, meningkatkan aksesibilitas dan memperluas area klik.",
+    "syntax": "<label for=\"...\">teks</label>",
+    "example": "<label for=\"nama\">Nama:</label>\n<input id=\"nama\">"
+  },
+  "legend": {
+    "title": "<legend>",
+    "category": "Form",
+    "description": "Menambahkan judul untuk sebuah <fieldset>.",
+    "syntax": "<legend>...</legend>",
+    "example": "<legend>Informasi Kontak</legend>"
+  },
+  "meter": {
+    "title": "<meter>",
+    "category": "Form",
+    "description": "Menampilkan pengukuran skalar dalam rentang yang diketahui, seperti kapasitas disk atau hasil voting.",
+    "syntax": "<meter value=\"...\" min=\"...\" max=\"...\"></meter>",
+    "example": "<meter value=\"70\" min=\"0\" max=\"100\"></meter>"
+  },
+  "optgroup": {
+    "title": "<optgroup>",
+    "category": "Form",
+    "description": "Mengelompokkan beberapa <option> di dalam <select> dengan label kelompok.",
+    "syntax": "<optgroup label=\"...\">...</optgroup>",
+    "example": "<optgroup label=\"Buah\">\n  <option>Apel</option>\n</optgroup>"
+  },
+  "option": {
+    "title": "<option>",
+    "category": "Form",
+    "description": "Menandai satu pilihan di dalam <select>, <optgroup>, atau <datalist>.",
+    "syntax": "<option value=\"...\">teks</option>",
+    "example": "<option value=\"id\">Indonesia</option>"
+  },
+  "output": {
+    "title": "<output>",
+    "category": "Form",
+    "description": "Menampilkan hasil kalkulasi atau output dari sebuah aksi/skrip, biasa dipakai dengan JavaScript.",
+    "syntax": "<output name=\"...\">...</output>",
+    "example": "<output name=\"hasil\">0</output>"
+  },
+  "progress": {
+    "title": "<progress>",
+    "category": "Form",
+    "description": "Menampilkan progress bar untuk menunjukkan kemajuan sebuah tugas, seperti proses upload.",
+    "syntax": "<progress value=\"...\" max=\"...\"></progress>",
+    "example": "<progress value=\"50\" max=\"100\"></progress>"
+  },
+  "select": {
+    "title": "<select>",
+    "category": "Form",
+    "description": "Membuat dropdown/menu pilihan. Isinya ditentukan oleh elemen <option> di dalamnya.",
+    "syntax": "<select>...</select>",
+    "example": "<select>\n  <option>Pilihan 1</option>\n</select>"
+  },
+  "textarea": {
+    "title": "<textarea>",
+    "category": "Form",
+    "description": "Membuat area input teks multi-baris, cocok untuk pesan panjang atau komentar.",
+    "syntax": "<textarea rows=\"...\" cols=\"...\"></textarea>",
+    "example": "<textarea rows=\"4\" placeholder=\"Tulis pesan...\"></textarea>"
+  },
+  "details": {
+    "title": "<details>",
+    "category": "Interaktif",
+    "description": "Membuat widget yang bisa dibuka/ditutup (expand/collapse) oleh pengguna, biasa dipakai untuk FAQ atau info tambahan.",
+    "syntax": "<details>...</details>",
+    "example": "<details>\n  <summary>Lihat detail</summary>\n  <p>Isi detail...</p>\n</details>"
+  },
+  "dialog": {
+    "title": "<dialog>",
+    "category": "Interaktif",
+    "description": "Membuat kotak dialog/modal native browser yang bisa ditampilkan atau disembunyikan.",
+    "syntax": "<dialog open>...</dialog>",
+    "example": "<dialog open>\n  <p>Ini adalah dialog.</p>\n</dialog>"
+  },
+  "summary": {
+    "title": "<summary>",
+    "category": "Interaktif",
+    "description": "Menjadi judul/ringkasan yang selalu terlihat dan bisa diklik untuk membuka <details>.",
+    "syntax": "<summary>...</summary>",
+    "example": "<summary>Klik untuk lihat lebih lanjut</summary>"
+  },
+  "slot": {
+    "title": "<slot>",
+    "category": "Web Components",
+    "description": "Menjadi tempat penampung (placeholder) konten di dalam Shadow DOM untuk Web Components.",
+    "syntax": "<slot name=\"...\"></slot>",
+    "example": "<slot name=\"judul\"></slot>"
+  },
+  "template": {
+    "title": "<template>",
+    "category": "Web Components",
+    "description": "Menyimpan markup HTML yang tidak langsung dirender, untuk diklon/dipakai ulang lewat JavaScript.",
+    "syntax": "<template>...</template>",
+    "example": "<template id=\"kartu\">\n  <div class=\"card\"></div>\n</template>"
+  }
+}

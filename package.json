@@ -1,0 +1,42 @@
+{
+  "name": "html-jtsx-snipdoc",
+  "displayName": "HTML J/Tsx SnipDoc",
+  "description": "snippet & hover-popup dokumentasi untuk HTML , JSX , TSX dalam 1 extension",
+  "version": "0.0.1",
+  "icon": "icon.ico",
+  "publisher": "udenbaguse",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/udenbaguse/html-jtsx-snipdoc.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:html",
+    "onLanguage:javascriptreact",
+    "onLanguage:typescriptreact"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {},
+  "scripts": {
+    "check": "node --check src/extension.js && node --check src/hoverProvider.js && node --check src/completionProvider.js && node --check src/tagUtils.js && node --check src/docsLoader.js",
+    "test": "npm run check",
+    "merge-docs": "node scripts/merge-docs.js",
+    "minify-docs": "node scripts/minify-docs.js",
+    "compile": "npm run merge-docs && npm run minify-docs && webpack --mode production",
+    "package": "npm run compile && vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.6.0",
+    "copy-webpack-plugin": "^12.0.0",
+    "esbuild": "^0.28.0",
+    "webpack": "^5.90.0",
+    "webpack-cli": "^5.1.0"
+  }
+}
